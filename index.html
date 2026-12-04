@@ -1,0 +1,71 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="m-0 font-sans">
+    <header
+        class="min-h-[430px] bg-cover bg-center text-white"
+        style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('images/heroSectionBackground.avif')"
+    >
+        <nav class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 pt-5 text-sm max-sm:flex-wrap">
+            <a class="shrink-0 text-white no-underline hover:text-white/80" href="#">Get the App</a>
+            <ul class="m-0 flex list-none flex-wrap justify-end gap-x-6 gap-y-2 p-0">
+                <li><a class="text-white no-underline hover:text-white/80" href="#">Investor Relations</a></li>
+                <li><a class="text-white no-underline hover:text-white/80" href="#">Add Restaurant</a></li>
+                <li><a class="text-white no-underline hover:text-white/80" href="#">Log in</a></li>
+                <li><a class="text-white no-underline hover:text-white/80" href="#">Sign up</a></li>
+            </ul>
+        </nav>
+
+        <section class="px-4 pb-[70px] pt-[45px] text-center">
+            <h1 class="mb-3">
+                <img
+                    class="mx-auto block w-[min(250px,70vw)]"
+                    src="images/heroSectionLogo.avif"
+                    alt="zomato"
+                >
+            </h1>
+            <p class="m-0 text-[clamp(1.25rem,3vw,2rem)]">
+                Discover the best food &amp; drinks in Pune
+            </p>
+
+            <div
+                class="mx-auto mt-6 flex h-14 w-[min(720px,calc(100%-32px))] items-center gap-[14px] rounded-[10px] bg-white px-[14px] text-left text-[#ef4f5f] shadow-[0_2px_8px_rgba(0,0,0,0.12)] max-sm:gap-[9px] max-sm:px-2"
+                role="search"
+            >
+                <label class="flex w-[38%] shrink-0 items-center gap-3 max-sm:w-[34%] max-sm:gap-[7px]">
+                    <svg class="h-5 w-5 shrink-0 fill-current" aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M12 22s8-7.2 8-13a8 8 0 1 0-16 0c0 5.8 8 13 8 13Zm0-10a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/>
+                    </svg>
+                    <select class="min-w-0 flex-1 cursor-pointer appearance-none bg-transparent p-0 text-[#363636] outline-none" aria-label="Location">
+                        <option selected>Pune</option>
+                        <option>Mumbai</option>
+                        <option>Bengaluru</option>
+                        <option>Hyderabad</option>
+                    </select>
+                    <span class="-translate-y-[3px] mx-1 h-3 w-3 shrink-0 rotate-45 border-b-2 border-r-2 border-[#8c8c8c]" aria-hidden="true"></span>
+                </label>
+
+                <span class="h-[30px] w-px shrink-0 bg-[#dedede]" aria-hidden="true"></span>
+
+                <label class="flex min-w-0 flex-1 items-center gap-3 max-sm:gap-[7px]">
+                    <svg class="h-5 w-5 shrink-0 fill-none stroke-current stroke-[2.5]" aria-hidden="true" viewBox="0 0 24 24">
+                        <circle cx="10.8" cy="10.8" r="6.8"/>
+                        <path d="m16 16 5 5"/>
+                    </svg>
+                    <input
+                        class="min-w-0 flex-1 bg-transparent p-0 text-[#363636] outline-none placeholder:text-[#828282] max-sm:text-[0.85rem]"
+                        type="search"
+                        placeholder="Search for a restaurant, cuisine or a dish"
+                        aria-label="Search restaurants"
+                    >
+                </label>
+            </div>
+        </section>
+    </header>
+</body>
+</html>
